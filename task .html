@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Color Layout</title>
+<style>
+  body {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    font-family: sans-serif;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 600px;
+    border: 2px solid #333;
+    padding: 12px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .bar {
+    height: 45px;
+    border: 1px solid #333;
+    border-radius: 2px;
+  }
+
+  .red   { background: #f83b3b; }
+  .cyan  { background: #16b8d6; }
+  .gray  { background: #7a7a7a; }
+
+  .middle-row {
+    display: flex;
+    gap: 12px;
+  }
+
+  .left-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .left-col .bar {
+    height: 65px;
+  }
+
+  .yellow { background: #ffc966; }
+  .orange { background: #ff9f45; }
+
+  .pink {
+    flex: 1;
+    background: #ff5cc4;
+    border: 1px solid #333;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="bar red"></div>
+  <div class="bar cyan"></div>
+
+  <div class="middle-row">
+    <div class="left-col">
+      <div class="bar yellow"></div>
+      <div class="bar orange"></div>
+    </div>
+    <div class="pink"></div>
+  </div>
+
+  <div class="bar gray"></div>
+
+</div>
+
+</body>
+</html>
